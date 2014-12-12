@@ -2,7 +2,7 @@ Bonjour,
 
 Ci-dessous le bilan de la semaine de travail sur synthèse et quelques pistes d'évolution à conduire. Nous sommes désolés de ne pas avoir eu le temps de vous contacter avant la conduite de ce travail, par la suite n'hésitez pas à réagir.
 
-Nous sommes à la recherche de personnes intéressés pour réaliser des tests sur l'application (installation, utilisation). En gros des béta-testeurs. Si ça vous intéresse contactez-nous.
+Nous sommes à la recherche de personnes intéressées pour réaliser des tests sur l'application (installation, utilisation). En gros des béta-testeurs. Si ça vous intéresse contactez-nous.
 
 Cordialement,
 
