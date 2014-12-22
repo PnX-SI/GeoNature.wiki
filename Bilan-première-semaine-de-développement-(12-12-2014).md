@@ -17,16 +17,16 @@ Gil et Amandine
 
 **DONE :**
 
-  - Liste des taches réalisées : https://github.com/PnEcrins/FF-synthese/releases
-  - Documentation : http://ff-synthese.readthedocs.org/
+  - Liste des taches réalisées : https://github.com/PnEcrins/GeoNature/releases
+  - Documentation : http://geonature.readthedocs.org/
   - Démo : http://92.222.107.92/synthese/
 
 
 **RÉFLEXION A CONDUIRE :**
 
- -  Gestion des utilisateurs et observateurs (https://github.com/PnEcrins/FF-synthese/issues/20)
+ -  Gestion des utilisateurs et observateurs (https://github.com/PnEcrins/GeoNature/issues/20)
 
- - Installation/Config de apache/postgresql : (https://github.com/PnEcrins/FF-synthese/issues/23, https://github.com/PnEcrins/FF-synthese/issues/22, https://github.com/PnEcrins/FF-synthese/issues/11)
+ - Installation/Config de apache/postgresql : (https://github.com/PnEcrins/GeoNature/issues/23, https://github.com/PnEcrins/GeoNature/issues/22, https://github.com/PnEcrins/GeoNature/issues/11)
     - Où met on l'appli?
     - 1 serveur 1 appli ou 1 serveur X applis
 
@@ -35,23 +35,23 @@ Gil et Amandine
  - Démo :
     - DNS démo (nom de domaine plus sympa)
     - trouver des béta-testeurs
-    - trouver un nom autre que synthèse (https://github.com/PnEcrins/FF-synthese/issues/31)
+    - trouver un nom autre que synthèse (https://github.com/PnEcrins/GeoNature/issues/31)
 
  - Synthèse :
     - table synthesefaune : Ajout d'un champ nom initial, suppression de la contrainte id_taxon
     - WEB API : UPDATE/INSERT/DELETE
     - Rendre optionnel les champs de filtre (recherche taxon)
     - Taxref v8 (voir si les listes de statuts de protection sont compatibles)
-    - Améliorer la popup tooltip au survol d'une donnée (https://github.com/PnEcrins/FF-synthese/issues/26)
-    - restaurer le fonctionnement des statistiques sur la page d'accueil https://github.com/PnEcrins/FF-synthese/issues/24)
-    - Création de modules de mise à dispostion des données (Export au format SINP) (https://github.com/PnEcrins/FF-synthese/issues/21)
+    - Améliorer la popup tooltip au survol d'une donnée (https://github.com/PnEcrins/GeoNature/issues/26)
+    - restaurer le fonctionnement des statistiques sur la page d'accueil https://github.com/PnEcrins/GeoNature/issues/24)
+    - Création de modules de mise à dispostion des données (Export au format SINP) (https://github.com/PnEcrins/GeoNature/issues/21)
     - Idée : mise en place d'une api get rest avec paramètres filtres + format
-    - Réorganiser l'interface : mettre le bandeau info taxon en bas (cf appli localisation) (https://github.com/PnEcrins/FF-synthese/issues/9)
+    - Réorganiser l'interface : mettre le bandeau info taxon en bas (cf appli localisation) (https://github.com/PnEcrins/GeoNature/issues/9)
 
 - Backoffice (Mise en place):
     - Gestion des dictionnaires
     - Gestion des taxons
-    - Gestion des utilisateurs et observateurs (https://github.com/PnEcrins/FF-synthese/issues/20)
+    - Gestion des utilisateurs et observateurs (https://github.com/PnEcrins/GeoNature/issues/20)
 
 - Contact faune :
     - Utiliser les données en base pour l'affichage des groupes taxonomiques (js)
@@ -66,22 +66,22 @@ Gil et Amandine
     - Tester la compatilité avec les applis androids
 
 
- - Dépersonalisation : https://github.com/PnEcrins/FF-synthese/issues/29
+ - Dépersonalisation : https://github.com/PnEcrins/GeoNature/issues/29
     - Bandeau plus générique
     - Page d'accueil (plus classe)
     - Mettre des noms plus génériques pour les images de l'interface (bandeau, favicon, ...)
-    - Mise en paramètre du titre de l'application https://github.com/PnEcrins/FF-synthese/issues/31
+    - Mise en paramètre du titre de l'application https://github.com/PnEcrins/GeoNature/issues/31
 
 
- - Documentation : https://github.com/PnEcrins/FF-synthese/issues/17
+ - Documentation : https://github.com/PnEcrins/GeoNature/issues/17
     - Faire une doc sur les possibilités de paramètrage (basique, avancé)
-    - Créer un MCD/MLD propre (a voir automatisation MLD windesign - DD pg_autodoc) https://github.com/PnEcrins/FF-synthese/issues/30, https://github.com/PnEcrins/FF-synthese/issues/11
-    - Import des données utilisateurs (shapes, taxonomie, observation, lots, sources, ...)  https://github.com/PnEcrins/FF-synthese/issues/16
+    - Créer un MCD/MLD propre (a voir automatisation MLD windesign - DD pg_autodoc) https://github.com/PnEcrins/GeoNature/issues/30, https://github.com/PnEcrins/GeoNature/issues/11
+    - Import des données utilisateurs (shapes, taxonomie, observation, lots, sources, ...)  https://github.com/PnEcrins/GeoNature/issues/16
     - Mise en place d'un/des script(s) sh pour automatiser l'installation
 
  - WMS :
     - Etudier sa suppression en passant pas les WMTS du géoportail (Trouver comment changer les styles des services IGN)
-    - Modif de l'adresse du wms faun/faun https://github.com/PnEcrins/FF-synthese/issues/14
+    - Modif de l'adresse du wms faun/faun https://github.com/PnEcrins/GeoNature/issues/14
 
  - Obs_occ :
     - évolution des schémas pour qu'ils soient intégrés dans les schémas de la synthese ??
