@@ -43,7 +43,7 @@ Gil et Amandine
     - Rendre optionnel les champs de filtre (recherche taxon)
     - Taxref v8 (voir si les listes de statuts de protection sont compatibles)
     - Améliorer la popup tooltip au survol d'une donnée (https://github.com/PnEcrins/GeoNature/issues/26)
-    - restaurer le fonctionnement des statistiques sur la page d'accueil https://github.com/PnEcrins/GeoNature/issues/24)
+    - restaurer le fonctionnement des statistiques sur la page d'accueil (https://github.com/PnEcrins/GeoNature/issues/24)
     - Création de modules de mise à dispostion des données (Export au format SINP) (https://github.com/PnEcrins/GeoNature/issues/21)
     - Idée : mise en place d'une api get rest avec paramètres filtres + format
     - Réorganiser l'interface : mettre le bandeau info taxon en bas (cf appli localisation) (https://github.com/PnEcrins/GeoNature/issues/9)
@@ -70,7 +70,7 @@ Gil et Amandine
     - Bandeau plus générique
     - Page d'accueil (plus classe)
     - Mettre des noms plus génériques pour les images de l'interface (bandeau, favicon, ...)
-    - Mise en paramètre du titre de l'application https://github.com/PnEcrins/GeoNature/issues/31
+    - Mise en paramètre du titre de l'application (https://github.com/PnEcrins/GeoNature/issues/31)
 
 
  - Documentation : https://github.com/PnEcrins/GeoNature/issues/17
