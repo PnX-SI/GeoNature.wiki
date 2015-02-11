@@ -1,1 +1,1 @@
-Welcome to the FF-synthese wiki!
+Welcome to the GEONATURE wiki!
