@@ -19,7 +19,7 @@ Gil et Amandine
 
   - Liste des taches réalisées : https://github.com/PnEcrins/GeoNature/releases
   - Documentation : http://geonature.readthedocs.org/
-  - Démo : http://92.222.107.92/synthese/
+  - Démo : http://92.222.107.92/geonature/
 
 
 **RÉFLEXION A CONDUIRE :**
