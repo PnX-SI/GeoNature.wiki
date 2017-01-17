@@ -1,0 +1,36 @@
+########################
+##### GEONATURE V2 #####
+########################
+
+## UsersHub 
+- Multi-structure
+Un admin secondaire peut gérer les utilisateurs de son organisme uniquement. Il voit les autres ? 
+Modifier les listes ?
+Il peut modifier les utilisateurs de tous les groupes ?
+Un niveau de droit qui permet les accès et utilisateurs d'une application plutot que d'un organisme ?
+- Renommer table t_menus en t_listes
+- Ajouter UsersHub en tant qu'appli dans UsersHub ?
+- Ajouter RECHERCHE dans UsersHub ?
+- Revoir interface UsersHub ?
+
+## TAXHUB
+- Repenser le nom français saisi dans bib_noms ?
+- Redimensionner les images ? Ou le faire traiter par GeoNature-atlas ?
+- Plus utiliser les infos de TaxRef (groupes, rangs, protection...) ?
+- Attributs GeoNature obligatoires ?
+
+## GEONATURE
+- Vues nomades à renommer ?
+- Pseudo-champs dans contactfaune sur la base des attributs dans TaxHub ?
+- Factoriser des aspects des contacts ?
+- Import de données avec CSV formatés dans Contacts ?
+- Saisie multi-structure
+- Ajouter programme ?
+- Clarifier programmes, lots, protocoles...
+- Projections et fond carto paramétrables
+- Surcouche CSS
+- Configuration et custo regroupés dans un dossier /custom
+- Science citoyenne ?
+- Validation des données
+- Liens entre données synthèse et accès à la donnée source, pour l'éditer notamment 
+- Vérifier la déclaration des géométries des tables et les virer de geometry_columns qui est une vue désormais
