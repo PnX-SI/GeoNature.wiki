@@ -20,6 +20,7 @@ Un niveau de droit qui permet les accès et utilisateurs d'une application pluto
 - Attributs GeoNature obligatoires ?
 
 ## GEONATURE
+- Modularité
 - Vues nomades à renommer ?
 - Pseudo-champs dans contactfaune sur la base des attributs dans TaxHub ?
 - Factoriser des aspects des contacts ?
@@ -34,3 +35,4 @@ Un niveau de droit qui permet les accès et utilisateurs d'une application pluto
 - Validation des données
 - Liens entre données synthèse et accès à la donnée source, pour l'éditer notamment 
 - Vérifier la déclaration des géométries des tables et les virer de geometry_columns qui est une vue désormais
+- Revoir le mode de présentation des listes de taxons à la saisie (nom scientifique | nom vernaculaire), autocomplétion
