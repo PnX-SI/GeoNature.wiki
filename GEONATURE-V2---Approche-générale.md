@@ -87,4 +87,7 @@ TECHNOS
 * Python Flask
 * AngularJS ?
 * Bootstrap
+* PostgreSQL - Postgis
+* Docker
+* Git
 
