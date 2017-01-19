@@ -28,7 +28,9 @@ Fonctionnalités accessibles coeur + module par module :
 ##IMPORTS ?
 
 	
-##QUALIFICATION (1 interface par sujet ou une interface globale ?)
+##QUALIFICATION 
+
+1 interface par sujet ou une interface globale ?
 
 * Validitation
 * Diffusion
