@@ -26,6 +26,7 @@ Un niveau de droit qui permet les accès et utilisateurs d'une application pluto
 - Factoriser des aspects des contacts ?
 - Import de données avec CSV formatés dans Contacts ?
 - Saisie multi-structure
+- Intégrer la distinction rédacteur / observateur
 - Ajouter programme ?
 - Clarifier programmes, lots, protocoles...
 - Projections et fond carto paramétrables
