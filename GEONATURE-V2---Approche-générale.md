@@ -3,7 +3,8 @@ COEUR
 ##AUTHENTIFICATION
 
 **Droits d'accès**
-Fonctionnalités accessibles coeur + module par module :
+
+Définition des fonctionnalités accessibles pour le coeur de GeoNature + module par module :
 * Consultation
 * Ajout de données
 * Modification de données (rédacteur, auteur, toutes)
