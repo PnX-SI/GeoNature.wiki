@@ -1,7 +1,7 @@
 COEUR
 =====
 ##AUTHENTIFICATION
-----------------
+
 **Droits d'accès**
 Fonctionnalités accessibles coeur + module par module :
 * Consultation
@@ -13,30 +13,30 @@ Fonctionnalités accessibles coeur + module par module :
   * Sur quel(s) critère(s) repose cette possibilité d'export ? Au niveau de chaque donnée, au niveau du lot, lien entre l'organisme de l'utilisateur et celui de la donnée ?
 
 ##HOME PAGE ET STATISTIQUES GENERALES
-        -----------------------------------
+
 	
-SYNTHESE
---------
+##SYNTHESE
+
 * définir les filtres de recherche
 	
-API
----
-	
-EXPORTS
--------
+##API
 
-IMPORTS ?
----------
 	
-QUALIFICATION (1 interface par sujet ou une interface globale ?)
--------------
+##EXPORTS
+
+
+##IMPORTS ?
+
+	
+##QUALIFICATION (1 interface par sujet ou une interface globale ?)
+
 * Validitation
 * Diffusion
 * Export ?
 * Peut-on/doit-on pourvoir changer le statut de suppression des données supprimées ?
 
-BACKOFFICE
-----------
+##BACKOFFICE
+
 * Programmes
 * Lots
 * Protocoles
