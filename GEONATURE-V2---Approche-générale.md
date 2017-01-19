@@ -1,47 +1,49 @@
 COEUR
 =====
-	AUTHENTIFICATION
-        ----------------
-		Droits d'accès
-		Fonctionnalités accessibles coeur + module par module
-			Consultation
-			Ajout de données
-			Modification de données (rédacteur, auteur, toutes)
-			Suppression de données (rédacteur, auteur, toutes)
-			Qualification des données (validation, diffusion)
-			Export de données
-				Sur quel(s) critère(s) repose cette possibilité d'export ? Au niveau de chaque donnée, au niveau du lot, lien entre l'organisme de l'utilisateur et celui de la donnée ?
+##AUTHENTIFICATION
+----------------
+**Droits d'accès**
+Fonctionnalités accessibles coeur + module par module :
+* Consultation
+* Ajout de données
+* Modification de données (rédacteur, auteur, toutes)
+* Suppression de données (rédacteur, auteur, toutes)
+* Qualification des données (validation, diffusion)
+* Export de données
+  * Sur quel(s) critère(s) repose cette possibilité d'export ? Au niveau de chaque donnée, au niveau du lot, lien entre l'organisme de l'utilisateur et celui de la donnée ?
 
-	HOME PAGE ET STATISTIQUES GENERALES
+##HOME PAGE ET STATISTIQUES GENERALES
         -----------------------------------
-	SYNTHESE
-        --------
-		définir les filtres de recherche
-	API
-        ---
 	
-        EXPORTS
-        -------
-	IMPORTS ?
-        ---------
-	QUALIFICATION (1 interface par sujet ou une interface globale ?)
-        -------------
-		* Validitation
-		* Diffusion
-		* Export ?
-		* Peut-on/doit-on pourvoir changer le statut de suppression des données supprimées ?
+SYNTHESE
+--------
+* définir les filtres de recherche
+	
+API
+---
+	
+EXPORTS
+-------
 
+IMPORTS ?
+---------
+	
+QUALIFICATION (1 interface par sujet ou une interface globale ?)
+-------------
+* Validitation
+* Diffusion
+* Export ?
+* Peut-on/doit-on pourvoir changer le statut de suppression des données supprimées ?
 
-	BACKOFFICE
-        ----------
-		* Programmes
-		* Lots
-		* Protocoles
-		* Précisions
-		* Sources
-		* Layers ?
-		...
-
+BACKOFFICE
+----------
+* Programmes
+* Lots
+* Protocoles
+* Précisions
+* Sources
+* Layers ?
+...
 
 INSTALLATION
 ============
