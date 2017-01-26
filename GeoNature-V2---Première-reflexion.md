@@ -37,3 +37,5 @@ Un niveau de droit qui permet les accès et utilisateurs d'une application pluto
 - Liens entre données synthèse et accès à la donnée source, pour l'éditer notamment 
 - Vérifier la déclaration des géométries des tables et les virer de geometry_columns qui est une vue désormais
 - Revoir le mode de présentation des listes de taxons à la saisie (nom scientifique | nom vernaculaire), autocomplétion
+- Authentification globale ou authentification par protocole ou mixte des 2 ?
+- Un module synthèse et un par protocole ou un bloc GeoNature intégrant la synthèse et certains protocoles (lesquels ?) ?
