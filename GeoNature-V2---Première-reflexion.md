@@ -41,3 +41,5 @@ Un niveau de droit qui permet les accès et utilisateurs d'une application pluto
 - Un module synthèse et un par protocole ou un bloc GeoNature intégrant la synthèse et certains protocoles (lesquels ?) ?
 - Quid des anciennes données ? Contact Faune et SICEN notamment. On les met dans un protocole archivé mais dans un programme commun ? 
 - Revoir statistiques HOME pour être plus générique. Les baser sur les programmes plutôt que les protocoles ? 
+
+Prévoir la possibilité de multilingue des outils.
