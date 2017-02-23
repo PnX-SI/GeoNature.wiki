@@ -28,8 +28,8 @@ Il est caractérisé par l’absence de protocole conduisant à l’observation
 **Contexte de l’observation**
 
 	- mode opératoire (voir si on met ça au niveau de chaque occurrence de taxon ou si c’est du niveau de l’observation)
-		- observation visuelle sans contact, 
-		- observation visuelle avec contact (cadavre, capture, piégeage), 
+		- observation visuelle sans contact (oeil nu, jumelles), 
+		- observation visuelle avec contact (cadavre, capture, piégeage, cueillette), 
 		- écoute sur le terrain, 
 		- enregistrement sonore,
 		- prise de vue (photographie ou vidéo),
