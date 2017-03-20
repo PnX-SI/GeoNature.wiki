@@ -1,6 +1,6 @@
 **AF - 03/03/2017**
 
-Il faudrait peut-être dans la base (pour éviter un retour vers les observateurs toujours fastidieux et pas évident -jugement, égaux, susceptibilité-) trouver un système d'alerte lorsque quelqu'un entre une donnée aberrante, douteuse ou exceptionnelle lui demandant de bien vérifier s'il est sûr à 100% et/de vérifier sa frappe de texte.  Cela se fait dans beaucoup de bases de données maintenant notamment avec les espèces à homologation. Ce petit message "automatique" peut aussi être envoyé par la personne vérifiant les données. Cela réglerait déjà automatiquement de nombreux cas.
+Il faudrait peut-être dans la base (pour éviter un retour vers les observateurs toujours fastidieux et pas évident) trouver un système d'alerte lorsque quelqu'un entre une donnée aberrante, douteuse ou exceptionnelle lui demandant de bien vérifier s'il est sûr à 100% et/de vérifier sa frappe de texte.  Cela se fait dans beaucoup de bases de données maintenant notamment avec les espèces à homologation. Ce petit message "automatique" peut aussi être envoyé par la personne vérifiant les données. Cela réglerait déjà automatiquement de nombreux cas.
 
 > Oui c'est un point intéressant à discuter.
 
@@ -13,9 +13,9 @@ Il faudrait peut-être dans la base (pour éviter un retour vers les observateur
 > Rouge = A rechercher car contacter il y a plus d'un an (pour les espèces patrimoniales) ou 3 ans (pour les non patrimoniales)
 > Gris = Facultatif car contacté dans cette unité il y a 1 an ou 3 ans
 > Jaune = Jamais vu dans cette unité géographique
-> En cliquant sur un taxon, on voit aussi la dernière date de contact du taxon dans l'unité et le nombre de contacts dans l'unité :
+> En cliquant sur un taxon, on voit aussi la dernière date de contact du taxon dans l'unité et le nombre de contacts dans l'unité.
 
-> On retrouve pareil dans la saisie WEB  :
+> On retrouve pareil dans la saisie WEB.
 
 > Du coup cela permet d'orienter la saisie mais aussi de limiter beaucoup les erreurs.
 
