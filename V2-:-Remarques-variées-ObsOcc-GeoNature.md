@@ -2,7 +2,7 @@
 
 Il faudrait peut-être dans la base (pour éviter un retour vers les observateurs toujours fastidieux et pas évident) trouver un système d'alerte lorsque quelqu'un entre une donnée aberrante, douteuse ou exceptionnelle lui demandant de bien vérifier s'il est sûr à 100% et/de vérifier sa frappe de texte.  Cela se fait dans beaucoup de bases de données maintenant notamment avec les espèces à homologation. Ce petit message "automatique" peut aussi être envoyé par la personne vérifiant les données. Cela réglerait déjà automatiquement de nombreux cas.
 
-> Oui c'est un point intéressant à discuter.
+> CM : Oui c'est un point intéressant à discuter.
 
 > Actuellement dans GeoNature, on ne peut saisir que des taxons qui ont été ajoutés à la liste des taxons du territoire.
 > Désormais avec TaxHub, les référents peuvent eux-mêmes ajouter une nouvelle espèce à cette liste.
@@ -51,7 +51,7 @@ Pour conclure, les différences avec ObsOcc ne sont pas énormes et Geonature po
 
 Une question sur le fonctionnement de la synthèse : Si on a beaucoup d’observations en résultat de requête, est-ce que toutes les observations peuvent être exportées (tableur ? SIG ?). Y a-t-il une limite ?
 
-> Quand il y a trop de données, il y a une limite d'affichage mais il est alors proposé de les télécharger au format XLS.
+> CM : Quand il y a trop de données, il y a une limite d'affichage mais il est alors proposé de les télécharger au format XLS.
 Je ne sais plus si il y a une limite pour l'export XLS, je demanderai à Gil.
 
 > Dans tous les cas, sur la page d'accueil il y a un module d'exports standards et là on peut exporter toutes les données. 
@@ -62,3 +62,6 @@ Ce module est générique et on peut s'ajouter autant d'export qu'on le souhaite
 - En ce qui concerne les communes littorales (je pense que les collègues des Calanques et de Guadeloupe ont les mêmes problèmes), lorsque l'observation se fait sur le littoral mais en mer, on a plus la détermination automatique de la commune. Je ne sais pas ce qui est le mieux, élargir la détection à la limite des 300 m ou permettre de la rentrer à la main par une liste de choix (communes ou code INSEE). En rapport avec cela, lorsqu'un agent n'a pas la commune qui s'affiche, il ne va pas dans le menu Lieu-dit pour avoir une information géographique, alors quelle est présente même s'il n'y a pas de détermination de la commune.
 - Quand on est en haute mer, pouvoir le spécifier
 - Peut être ajouter une obligation à certain champs pour ne pas occulter de données utiles (exemple Lieu-dit si on est pas en haute mer bien sûr)
+
+**AF - 24/03/2017**
+> Pour les obs en mer, on avait résolu le pb avec Bruno en ajoutant de mémoire dans la couche communes un polygone large qui correspond grosso modo à la mer et qui affiche dans ce cas 'mer' dans le champ Commune. Par contre il faudrait que à l'instar de l'altitude, la profondeur puisse être calculée automatiquement au clic.
