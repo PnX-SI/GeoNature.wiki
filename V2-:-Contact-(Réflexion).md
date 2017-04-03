@@ -61,6 +61,8 @@ Il est caractérisé par l’absence de protocole conduisant à l’observation
 
 Ajouter un champs REMARQUES et intégrer un mécanisme de pseudo-champs sur un fonctionnement similaire à celui des attributs de TaxHub ?
 
+Ajouter la possibilité de joindre une photo ?
+
 ## REMARQUES AMANDINE SAHL ##
 
 - Pourquoi mode d’acquisition (1-n). Ce n'est pas plutôt du 1..1 ???
