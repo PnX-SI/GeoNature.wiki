@@ -60,3 +60,13 @@ Il est caractérisé par l’absence de protocole conduisant à l’observation
 	- Media (n-n) (facultatif) : voir si avec légendage possible et auteur ? Plus complexe en mobile
 
 Ajouter un champs REMARQUES et intégrer un mécanisme de pseudo-champs sur un fonctionnement similaire à celui des attributs de TaxHub ?
+
+## REMARQUES AMANDINE SAHL ##
+
+- Pourquoi mode d’acquisition (1-n). Ce n'est pas plutôt du 1..1 ???
+
+- Pour ce qui est du mécanisme des pseudo champs je suis assez favorable même si c'est dangereux. Par contre il faudrait qu'il soit dépendant du groupe taxonomique (comportement pour l'ornitho) comme Stade/phénologie/age.
+
+- Je ne comprends pas pourquoi Stade/phénologie/age et age sont en  (1-n) et décorrélés du dénombrement.
+
+- Critère(s) de détermination : je ne suis pas du tout favorable à un champ libre
