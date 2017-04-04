@@ -46,22 +46,21 @@ Il est caractérisé par l’absence de protocole conduisant à l’observation
 		- lot/jeu de données/étude (je pense que c’est la même chose)
 			- id, nom, description
 			- financeurs (facultatif)
-			- propriétaire (not null)
+			- propriétaire (not null) lié à bib_organisme
+			- producteur (not null) lié à bib_organisme
 			- donnée publique : oui/non 
-			- transmission (n-n) : à qui, date, remarques, etc... Niveau lot ou occurence de taxon ?
+			- transmission (n-n) : à qui, date, remarques, etc... Niveau lot ou occurrence de taxon ?
+                        - programme : Contact aléatoire, ATBI, Etude d’impact, Inventaire, etc. 
 		- protocole (= contact)
-		- rattachement à un programme (facultatif): ATBI, Etude d’impact, Inventaire, etc. Niveau lot ou occurence de taxon ?
-	- Validation / Relecture
-	- Diffusable/sensible (not null)(oui/non). Attention, la donnée peut être diffusable dans certains contextes et dans d’autres non. Le terme de sensibilité semble plus approprié. Selon le contexte de diffusion, on se pose la question de savoir si on diffuse ou non les données sensibles. La notion de sensibilité amène aussi à une justification. Y a associer un champs texte ou une liste de justification ?
+	- Validation / Relecture (Désactivable)
+	- Sensible (not null) (oui/non ou alors liste SINP ?). La notion de diffusion est déduite de la sensibilité. A voir si c'est saisi observation ou une liste de cd_ref et de criteres.La notion de sensibilité amène aussi à une justification. Y a associer un champs texte ou une liste de justification ?
 	- Export : sujet complexe qui va dépendre de nombreux paramètres difficiles à prédéfinir (utilisateur connecté et ses droits, son organisme, s’il est observateur oui/non de la donnée, si la donnée est publique oui/non, si la donnée est sensible oui/non, du statut de validation/relecture Chaque gestionnaire de l’instance GeoNature aura des besoins/choix différents). Cela est plus une fonctionnalité en fonction des droits et des choix qu'une info relative à la donnée ? A gérer au niveau de la donnée, des lots, des programmes ou autre ?
 	- Suppression (not null) : oui/non non par défaut 
 	- Date d'insertion et de mise à jour (not null) : trigger
-	- Numérisateur (not null) : automatique = utilisateur logué
-	- Media (n-n) (facultatif) : voir si avec légendage possible et auteur ? Plus complexe en mobile
+	- Numérisateur (not null) : automatique = utilisateur logué pour avoir les droits de modification
+	- Media (n-n) (facultatif) : Photos. voir si avec légendage possible et auteur ? Plus complexe en mobile
 
 Ajouter un champs REMARQUES et intégrer un mécanisme de pseudo-champs sur un fonctionnement similaire à celui des attributs de TaxHub ?
-
-Ajouter la possibilité de joindre une photo ?
 
 ## REMARQUES AMANDINE SAHL ##
 
