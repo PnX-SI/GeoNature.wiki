@@ -18,6 +18,10 @@ A voir aussi si on fait un outil avec son schéma/formulaire pour les contacts s
 
 La liste des taxons saisissables est liée à `taxonomie.bib_noms` et les rangs/groupes de TaxRef et non plus sur les listes de TaxHub. Hormis la liste "Saisie possible" qui permet d'avoir des taxons sur le territoire que l'on ne peut pas saisir dans le Contact. 
 
+Présentation du protocole : http://geonature.fr/protocoles.html#contact-faune
+
+On gardera le découpage du territoire en unités géographiques (polygones ou mailles) qui permet d'orienter la saisie en fonction de l'unité géographique et de la dernière saisie de chaque taxon (dans la synthèse). 
+
 **Contexte de l’observation**
 
 	- Temporalité = Quand?
