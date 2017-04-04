@@ -22,6 +22,8 @@ Présentation du protocole : http://geonature.fr/protocoles.html#contact-faune
 
 On gardera le découpage du territoire en unités géographiques (polygones ou mailles) qui permet d'orienter la saisie en fonction de l'unité géographique et de la dernière saisie de chaque taxon (dans la synthèse). 
 
+Éventuellement, revoir le fonctionnement en BDD de ce calcul, passer les durées (1 an si patrimonial, 3 ans si non patrimonial) en paramètres et recalculer la couleur chaque nuit plutôt que chaque 1° janvier. 
+
 **Contexte de l’observation**
 
 	- Temporalité = Quand?
